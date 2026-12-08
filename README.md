@@ -5,7 +5,7 @@ An advanced ESP32-based robotic manipulator designed for **landmine detection, i
 The robot can operate in both **Manual Mode** and **Automatic Mode**, allowing users to remotely monitor, navigate, detect metallic objects, and manipulate hazardous items using a multi-DOF robotic arm.
 
 --- 
--  🤖 Team Members
+#-  🤖 Team Members
         -1. Imran Nazir
         -2. Muhammad Zulqarnain
         -3. Waqas Ajaz
