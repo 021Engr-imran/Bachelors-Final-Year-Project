@@ -6,9 +6,9 @@ The robot can operate in both **Manual Mode** and **Automatic Mode**, allowing u
 
 --- 
 #-  🤖 Team Members
-        -1. Imran Nazir
-        -2. Muhammad Zulqarnain
-        -3. Waqas Ajaz
+        1. Imran Nazir//
+        2. Muhammad Zulqarnain //
+        3. Waqas Ajaz //
     -Department of Information and Communication Engineering
     -BS Intelligent Systems and Robotics
     -Superviosr: Dr. Engr. Zain Ul Abiden Akhtar
